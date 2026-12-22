@@ -39,7 +39,7 @@ stage.add(terrain, myMesh); // any three.js object; it is lit, shadowed and haze
 
 **[Instructions](docs/INSTRUCTIONS.md)** · [System design](docs/SYSTEM-DESIGN.md) ·
 [Concepts (CS184 → papers)](docs/CONCEPTS.md) · [Research: what next](docs/RESEARCH.md) · [Viz log](docs/VIZ-LOG.md) ·
-[File structure](docs/FILE-STRUCTURE.md) · [Prompt log](docs/PROMPTS.md) · MIT license
+[File structure](docs/FILE-STRUCTURE.md) · MIT license
 
 ## How it was built
 

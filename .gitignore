@@ -2,3 +2,9 @@ node_modules/
 dist/
 .claude/
 .DS_Store
+
+# Build notes, kept local
+/CLAUDE.md
+/Shortcuts.md
+/full 3d graphics library that can make extremely novel high fiedelity graphics by looking at the SOTA reseach.md
+/docs/PROMPTS.md
